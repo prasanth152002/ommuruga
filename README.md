@@ -43,5 +43,3 @@ Open the live site, tap the book, fill the form with a test name and number, and
 - The form only sends details when the visitor ticks the consent box. Skipping still opens the book.
 - Phone numbers are personal data. Keep the Sheet private, share it only with people who need it, and add a short privacy line to the site saying what you do with the numbers. If you plan to send WhatsApp messages in bulk, check WhatsApp's rules for business messaging first.
 - The sayings are original wording written for this site. They are not quotations from any printed book. Replace them with your book's own text if that is what devotees should read.
-# ommuruga
-# ommuruga
